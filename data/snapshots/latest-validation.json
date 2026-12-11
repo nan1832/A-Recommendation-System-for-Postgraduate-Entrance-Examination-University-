@@ -5,9 +5,9 @@
     "4 published plan values are nonpositive and will be treated as unavailable"
   ],
   "counts": {
-    "previous": 1764,
+    "previous": 1766,
     "next": 1766,
-    "changeRate": 0.0011337868480725624
+    "changeRate": 0
   },
-  "snapshotHash": "20d156cafe84dd9d9e84a19bd6b139c46e60373020f15979014c26fbbf46d774"
+  "snapshotHash": "9a34a628dcaef8fe78a951e8d80329438b7fc548013c5d83b4934575f74d0a6d"
 }
