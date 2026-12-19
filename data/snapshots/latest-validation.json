@@ -2,12 +2,13 @@
   "publishable": true,
   "errors": [],
   "warnings": [
-    "4 published plan values are nonpositive and will be treated as unavailable"
+    "Offering count decreased 1.1%",
+    "3 published plan values are nonpositive and will be treated as unavailable"
   ],
   "counts": {
     "previous": 1765,
-    "next": 1765,
-    "changeRate": 0
+    "next": 1746,
+    "changeRate": -0.01076487252124646
   },
-  "snapshotHash": "edeac186b5145e4be5792241ce6aec1f728fe5248f2b7e05cc9910782fcee67f"
+  "snapshotHash": "bcadbed20c22f78bca56283bc7c1be7abfeeee9c6008d53790b4efc09d30130e"
 }
